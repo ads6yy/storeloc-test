@@ -15,4 +15,5 @@ use Illuminate\Support\Facades\Route;
 */
 
 Route::get('/', [StorelocController::class, 'index'])->name('index');
+Route::get('/login', [StorelocController::class, 'login'])->name('login');
 Route::get('/resultats', [StorelocController::class, 'results'])->name('results');

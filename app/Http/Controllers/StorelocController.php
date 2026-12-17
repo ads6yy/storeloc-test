@@ -48,4 +48,9 @@ class StorelocController extends Controller
             'stores' => $stores,
         ]);
     }
+
+    public function login()
+    {
+        return view('login');
+    }
 }
